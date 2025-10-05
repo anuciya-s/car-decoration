@@ -1,0 +1,38 @@
+/* HomePage.css */
+
+/* Card hover effect */
+.hover-scale {
+  transition: transform 0.3s ease;
+}
+.hover-scale:hover {
+  transform: scale(1.05);
+}
+
+/* Badge style improvements */
+.badge {
+  font-size: 0.9rem;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+/* Card shadow */
+.card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.card img {
+  border-bottom: 2px solid #eee;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Button styling */
+.btn {
+  border-radius: 10px;
+  font-weight: bold;
+}

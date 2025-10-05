@@ -1,0 +1,337 @@
+.aboutus-container {
+
+  padding: 20px;
+
+  font-family: Arial, sans-serif;
+
+  background: #f5f0ff;
+
+}
+
+
+
+.title {
+
+  text-align: center;
+
+  font-size: 3rem;
+
+  margin-bottom: 20px;
+
+  color: #6a0dad;
+
+}
+
+
+
+.mission-card {
+
+  margin-bottom: 25px;
+
+  padding: 20px;
+
+  border-radius: 12px;
+
+  text-align: center;
+
+  background: #e6ccff;
+
+  color: #4b0082;
+
+}
+
+
+
+.search-filter {
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 10px;
+
+  margin-bottom: 20px;
+
+  flex-wrap: wrap;
+
+}
+
+
+
+.owner-search, .filter-select {
+
+  padding: 6px 10px;
+
+  font-size: 14px;
+
+  border-radius: 6px;
+
+  border: 1px solid #d1b3ff;
+
+  min-width: 120px;
+
+}
+/* Ventors Page Description */
+.page-description {
+  max-width: 800px;      /* Limit width for readability */
+  margin: 0 auto 30px;   /* Center and add space below */
+  text-align: center;    /* Center the text */
+  font-size: 1.1rem;     /* Slightly larger than default */
+  line-height: 1.6;      /* Better spacing between lines */
+  color: #4b0082;        /* Dark violet text to match theme */
+  background: rgba(230, 204, 255, 0.2); /* Soft pastel background */
+  padding: 15px 20px;    /* Padding inside the box */
+  border-radius: 10px;   /* Rounded corners */
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1); /* Soft shadow for depth */
+  font-family: 'Arial', sans-serif;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+  .page-description {
+    font-size: 1rem;
+    padding: 12px 15px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .page-description {
+    font-size: 0.95rem;
+    padding: 10px 12px;
+  }
+}
+
+
+
+
+.owner-container-horizontal {
+
+  display: flex;
+
+  overflow-x: auto;
+
+  gap: 15px;
+
+  padding-bottom: 20px;
+
+  scroll-behavior: smooth;
+
+}
+
+
+
+.owner-card {
+
+  width: 220px;
+
+  padding: 12px;
+
+  border-radius: 12px;
+
+  text-align: left;
+
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+
+  flex-shrink: 0;
+
+  color: #333;
+
+  transition: transform 0.3s, box-shadow 0.3s;
+
+}
+
+
+
+.owner-card:hover {
+
+  transform: translate(-5px);
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+
+}
+
+
+
+.pastel-violet-card {
+
+  background: linear-gradient(135deg, #e6ccff, #d1b3ff);
+
+}
+
+
+
+.owner-img {
+
+  width: 100%;
+
+  border-radius: 10px;
+
+  margin-bottom: 8px;
+
+}
+
+
+
+.add-owner-card {
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  background: #d8b3ff;
+
+  color: #4b0082;
+
+  font-size: 1.2rem;
+
+  transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+
+}
+
+
+
+.add-owner-card:hover {
+
+  transform: translate(-5px);
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+
+  background: #b366ff;
+
+  color: white;
+
+}
+
+
+
+.footer {
+
+  text-align: center;
+
+  padding: 15px 0;
+
+  margin-top: 30px;
+
+  font-weight: bold;
+
+  background: linear-gradient(135deg, #e6ccff, #d1b3ff);
+
+  color: #4b0082;
+
+  border-radius: 10px;
+
+}
+
+
+
+/* ---------------- Responsive ---------------- */
+
+
+
+@media screen and (max-width: 768px) {
+
+  .title {
+
+    font-size: 2.5rem;
+
+  }
+
+
+
+  .owner-card {
+
+    width: 180px;
+
+    padding: 10px;
+
+  }
+
+
+
+  .owner-search, .filter-select {
+
+    width: 100%;
+
+    max-width: 250px;
+
+  }
+
+
+
+  .mission-card {
+
+    padding: 15px;
+
+    font-size: 0.95rem;
+
+  }
+
+}
+
+
+
+@media screen and (max-width: 480px) {
+
+  .title {
+
+    font-size: 2rem;
+
+  }
+
+
+
+  .owner-card {
+
+    width: 150px;
+
+    padding: 8px;
+
+    font-size: 0.85rem;
+
+  }
+
+
+
+  .mission-card {
+
+    font-size: 0.9rem;
+
+    padding: 12px;
+
+  }
+
+
+
+  .add-owner-card {
+
+    font-size: 1rem;
+
+  }
+
+}
+
+
+
+/* Hide scrollbar for cleaner look */
+
+.owner-container-horizontal::-webkit-scrollbar {
+
+  display: none;
+
+}
+
+
+
+.owner-container-horizontal {
+
+  -ms-overflow-style: none;  /* IE and Edge */
+
+  scrollbar-width: none;  /* Firefox */
+
+}
